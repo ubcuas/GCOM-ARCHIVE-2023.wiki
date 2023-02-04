@@ -1,4 +1,12 @@
 # AircraftStatus
+| Name  | Type | Comments
+| ------------- | ------------- | ------------- |
+| Velocity  | `int`  | |
+| Longitude  | `string`  | |
+| Latitude | `float` | |
+| Altitude | `float` | |
+| Heading | `float` | |
+| BatteryVoltage | `float` | |
 # Waypoint
 | Name  | Type | Comments
 | ------------- | ------------- | ------------- |
@@ -22,3 +30,14 @@
 * [GET]  /waypoints
 * [POST] /waypoints
 # AEACRoute
+| Name  | Type | Comments
+| ------------- | ------------- | ------------- |
+| ID  | `int`  | Auto-generated
+| Number  | `int`  | |
+| StartWaypoint | `string` | Waypoint Name |
+| EndWaypoint | `string` | Waypoint Name |
+| Passengers | `int` | |
+| MaxVehicleWeight | `float` | |
+| Value | `float` | |
+| Remarks | `string` | |
+| Order | `int` | |
