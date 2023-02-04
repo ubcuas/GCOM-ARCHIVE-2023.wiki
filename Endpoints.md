@@ -5,9 +5,7 @@
 | [POST] | /waypoints | Stores a list of waypoints |
 
 ## Examples 
-[GET] {{url}}/waypoints
-
-Response: 200 OK
+**[GET] {{url}}/waypoints**
 ```json
 [
   {
@@ -16,13 +14,18 @@ Response: 200 OK
     "longitude": 1.234,
     "latitude": 1.234,
     "altitude": 123
-  },
+  }
+]
+```
+
+**[POST] {{url}}/waypoints**
+```json
+[
   {
     "id": 2,
     "name": "Beta",
     "longitude": 1.234,
     "latitude": 1.234,
     "altitude": 123
-  },
+  }
 ]
-```
