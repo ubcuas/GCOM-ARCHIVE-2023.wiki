@@ -1,0 +1,3 @@
+* AircraftStatus
+* Waypoint
+* AEACRoute
