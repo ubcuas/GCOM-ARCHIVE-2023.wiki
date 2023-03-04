@@ -45,5 +45,7 @@ Avoid the area bounded by: Zulu; Bravo; Tango; Uniform.  Rejoin the route at Lim
 **[POST] /qr/task2**
 
 Route number 1: 2 pers; Lima; Quebec; 15 kg; obstacle 2 m to NE; $112
+
 Route number 2: 6 pers; Delta; Charlie; 5 kg; nil; $50
+
 Route number 3: 4 pers; Alpha; Zulu; 15 kg; other comment; $150
