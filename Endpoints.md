@@ -32,6 +32,7 @@
     "altitude": 123
   }
 ]
+```
 
 **[POST] /qr/task1/route**
 Follow route: Quebec; Lima; Alpha; Tango
